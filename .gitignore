@@ -1,0 +1,44 @@
+# --- OS / Editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Python (backend) ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+coverage.*
+htmlcov/
+# packaging
+backend/build/
+backend/dist/
+backend/*.egg-info/
+
+# --- Node/React (frontend) ---
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+# (if you ever use Next.js)
+frontend/.next/
+
+# --- Env & local config ---
+.env
+.env.*
+
+# Firebase Admin credential
+**/service-account.json
+
+# Frontend Firebase config
+**/firebase-config.js
+
+# --- Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
